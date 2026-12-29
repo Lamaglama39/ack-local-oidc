@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+tfplan
+
+# Generated files
+/work/
+/kind-config.yaml
+/values.yaml
+/jwks.json
+/bucket.yaml
+/bucket-denied.yaml
+kubeconfig
+
+.claude/
+.DS_Store
